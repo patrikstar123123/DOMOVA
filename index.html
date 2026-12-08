@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DOMOVA — Нерухомість України</title>
+<meta name="description" content="DOMOVA — перевірена нерухомість України: квартири, будинки та новобудови в Києві, Одесі, Львові та Харкові.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="back.png" fetchpriority="high">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap"></noscript>
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10H3z"/><path d="M9.5 21v-6.5h5V21" stroke="#c4a468"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></symbol>
+</svg>
+
+<header class="site-header" id="header">
+  <a class="logo" href="#top" aria-label="DOMOVA — на головну" data-i18n-attr="aria-label:logo_aria">
+    <svg aria-hidden="true"><use href="#i-logo"/></svg>
+    DOMOVA
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#top" class="on" aria-current="page" data-i18n="nav_home">Головна</a>
+    <a href="#offersSection" data-i18n="nav_offers">Нерухомість</a>
+  </nav>
+  <div class="hactions">
+    <div class="lang" id="lang">
+      <button type="button" class="icon-btn" id="langBtn" aria-label="Мова" title="Мова" data-i18n-attr="aria-label:lang_aria;title:lang_aria" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>
+      </button>
+      <div class="lang-menu" id="langMenu">
+        <button type="button" data-lang="uk" aria-pressed="true">Українська</button>
+        <button type="button" data-lang="ru" aria-pressed="false">Русский</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <button class="icon-btn" id="favBtn" aria-label="Показати обране" title="Обране" data-i18n-attr="aria-label:fav_aria;title:fav_title">
+      <svg width="19" height="19" fill="currentColor" aria-hidden="true"><use href="#i-heart"/></svg>
+      <span class="badge" id="favCount">0</span>
+    </button>
+    <button class="icon-btn burger" id="burger" aria-label="Меню" data-i18n-attr="aria-label:menu" aria-controls="nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <span class="eyebrow" data-i18n="eyebrow">Нерухомість України · 2026</span>
+    <h1 data-i18n-html="h1">Знайдіть свій <em>ідеальний</em> дім</h1>
+
+    <div class="stats">
+      <div data-i18n-html="stat1"><b>12 400+</b>об’єктів у базі</div>
+      <div data-i18n-html="stat2"><b>38</b>міст України</div>
+      <div data-i18n-html="stat3"><b>15 хв</b>середній час відповіді</div>
+    </div>
+  </div>
+</section>
+
+<section class="benefits">
+  <div class="wrap benefits-grid reveal">
+    <div class="benefit">
+      <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.4 8.4-8 9-4.6-.6-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <div><h3 data-i18n="b1_t">Перевірені об’єкти</h3><p data-i18n="b1_p">Кожне оголошення проходить ручну модерацію та перевірку документів.</p></div>
+    </div>
+    <div class="benefit">
+      <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <div><h3 data-i18n="b2_t">Перегляд за 24 години</h3><p data-i18n="b2_p">Узгодимо зустріч із власником у зручний для вас час — навіть сьогодні.</p></div>
+    </div>
+    <div class="benefit">
+      <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.6 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16l-5.3 2.8 1.1-6.1L3.3 8.4l6.1-.8z"/></svg></div>
+      <div><h3 data-i18n="b3_t">Без прихованих комісій</h3><p data-i18n="b3_p">Прозорі ціни та супровід юриста на всіх етапах угоди.</p></div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="sec" id="offersSection">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <h2 id="offersTitle">Нерухомість</h2>
+          <p class="sec-sub" id="offersSub">Усі об’єкти: квартири, будинки та новобудови</p>
+        </div>
+        <div class="sec-tools">
+          <button class="btn" id="resetBtn" hidden type="button" data-i18n="reset_filters">Скинути фільтри</button>
+          <button class="btn btn-filter" id="filterBtn" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M7 12h10M10 19h4"/></svg>
+            <span data-i18n="filter">Фільтр</span>
+          </button>
+          <select class="mini-select" id="sortSel" aria-label="Сортування" data-i18n-attr="aria-label:sort_aria">
+            <option value="default" data-i18n="sort_default">Спочатку популярні</option>
+            <option value="price-asc" data-i18n="sort_asc">Ціна: за зростанням</option>
+            <option value="price-desc" data-i18n="sort_desc">Ціна: за спаданням</option>
+            <option value="area-desc" data-i18n="sort_area">Площа: більша</option>
+          </select>
+        </div>
+      </div>
+      <div class="offers-grid" id="offers"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <svg aria-hidden="true"><use href="#i-logo"/></svg>
+          DOMOVA
+        </a>
+        <p data-i18n="footer_text">Допомагаємо знаходити ідеальне житло в Україні з 2019 року. Понад 12 000 угод і тисячі задоволених родин.</p>
+      </div>
+      <div class="footer-contacts">
+        <div class="footer-label" data-i18n="footer_label">Зв’язатися з нами</div>
+        <a href="tel:+380441234567">+380 44 123 45 67</a>
+        <a href="mailto:hello@domova.ua">hello@domova.ua</a>
+        <span data-i18n="footer_addr">Київ, вул. Хрещатик, 22</span>
+        <span data-i18n="footer_hours">Пн–Нд, 9:00–21:00</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer_c">© 2026 DOMOVA — нерухомість України</span>
+      <span data-i18n="footer_r">Усі права захищені</span>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+  <div class="modal" id="modalBody"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const HOUSES=[
+  {id:1,img:'house1.png',type:'apt',city:'kyiv',district:'pechersk',rooms:3,area:85,floor:'7/12',price:6500000,tag:'hot',tagType:'hot'},
+  {id:2,img:'house2.png',type:'house',city:'lviv',district:'briukhovychi',rooms:4,area:120,storeys:2,price:9200000,tag:'excl',tagType:''},
+  {id:3,img:'house3.png',type:'new',city:'odesa',district:'arcadia',rooms:2,area:68,floor:'5/16',price:4100000,tag:'new',tagType:'new'},
+  {id:4,img:'house4.png',type:'apt',city:'kyiv',district:'holosiivskyi',rooms:2,area:62,floor:'4/9',price:3400000,tag:'',tagType:''},
+  {id:5,img:'house5.png',type:'house',city:'kharkiv',district:'piatykhatky',rooms:5,area:180,storeys:3,price:7800000,tag:'',tagType:''},
+  {id:6,img:'house6.png',type:'apt',city:'kyiv',district:'pechersk',rooms:4,area:140,floor:'24/24',price:14500000,tag:'prem',tagType:'gold'},
+  {id:7,img:'house7.png',type:'new',city:'lviv',district:'center',rooms:1,area:38,floor:'2/5',price:2100000,tag:'deal',tagType:'new'}
+];
+
+/* ───────── Переклади ───────── */
+const CITIES={
+  kyiv:{uk:'Київ',ru:'Киев',en:'Kyiv'},
+  lviv:{uk:'Львів',ru:'Львов',en:'Lviv'},
+  odesa:{uk:'Одеса',ru:'Одесса',en:'Odesa'},
+  kharkiv:{uk:'Харків',ru:'Харьков',en:'Kharkiv'}
+};
+const DISTRICTS={
+  pechersk:{uk:'Печерськ',ru:'Печерск',en:'Pechersk'},
+  briukhovychi:{uk:'Брюховичі',ru:'Брюховичи',en:'Briukhovychi'},
+  arcadia:{uk:'Аркадія',ru:'Аркадия',en:'Arcadia'},
+  holosiivskyi:{uk:'Голосіївський',ru:'Голосеевский',en:'Holosiivskyi'},
+  piatykhatky:{uk:'П’ятихатки',ru:'Пятихатки',en:'Piatykhatky'},
+  center:{uk:'Центр',ru:'Центр',en:'City centre'}
+};
+const HX={
+  1:{
+    uk:{title:'Світла 3-кімнатна квартира',desc:'Простора квартира з панорамними вікнами та якісним ремонтом. Будинок бізнес-класу, закрита територія та підземний паркінг.',features:['Панорамні вікна','Підземний паркінг','Охорона 24/7','7 хвилин до метро']},
+    ru:{title:'Светлая 3-комнатная квартира',desc:'Просторная квартира с панорамными окнами и качественным ремонтом. Дом бизнес-класса, закрытая территория и подземный паркинг.',features:['Панорамные окна','Подземный паркинг','Охрана 24/7','7 минут до метро']},
+    en:{title:'Bright 3-room apartment',desc:'Spacious apartment with panoramic windows and high-quality renovation. Business-class building, gated grounds and underground parking.',features:['Panoramic windows','Underground parking','24/7 security','7 minutes to the metro']}
+  },
+  2:{
+    uk:{title:'Заміський будинок із садом',desc:'Затишний будинок у тихому районі Львова. Власна ділянка 6 соток, сад, тераса та гараж на два автомобілі.',features:['Ділянка 6 соток','Гараж на 2 авто','Тераса з видом','Камін']},
+    ru:{title:'Загородный дом с садом',desc:'Уютный дом в тихом районе Львова. Собственный участок 6 соток, сад, терраса и гараж на два автомобиля.',features:['Участок 6 соток','Гараж на 2 авто','Терраса с видом','Камин']},
+    en:{title:'Country house with a garden',desc:'Cozy house in a quiet area of Lviv. Private 600 m² plot, garden, terrace and a two-car garage.',features:['600 m² plot','Two-car garage','Terrace with a view','Fireplace']}
+  },
+  3:{
+    uk:{title:'Новобудова біля моря',desc:'Квартира в новому житловому комплексі за 7 хвилин від моря. Здача будинку — 2026 рік. Розстрочка від забудовника.',features:['7 хвилин до моря','Розстрочка 0%','Закритий двір','Дитячий майданчик']},
+    ru:{title:'Новостройка у моря',desc:'Квартира в новом жилом комплексе в 7 минутах от моря. Сдача дома — 2026 год. Рассрочка от застройщика.',features:['7 минут до моря','Рассрочка 0%','Закрытый двор','Детская площадка']},
+    en:{title:'New build by the sea',desc:'Apartment in a new residential complex 7 minutes from the sea. Completion in 2026. Instalment plan from the developer.',features:['7 minutes to the sea','0% instalments','Gated courtyard','Playground']}
+  },
+  4:{
+    uk:{title:'Квартира з дизайнерським ремонтом',desc:'Готова до заселення квартира з сучасним ремонтом і всією технікою. Тихий зелений район поруч із парком.',features:['Ремонт 2025 року','Уся техніка','Поруч парк','Тепла підлога']},
+    ru:{title:'Квартира с дизайнерским ремонтом',desc:'Готовая к заселению квартира с современным ремонтом и всей техникой. Тихий зелёный район рядом с парком.',features:['Ремонт 2025 года','Вся техника','Рядом парк','Тёплый пол']},
+    en:{title:'Apartment with designer renovation',desc:'Move-in ready apartment with modern renovation and all appliances. Quiet green area next to a park.',features:['Renovated in 2025','All appliances included','Park nearby','Underfloor heating']}
+  },
+  5:{
+    uk:{title:'Будинок біля лісу',desc:'Просторий будинок для великої родини. Вихід у ліс, панорамна тераса та автономне опалення.',features:['Ділянка 12 соток','Автономне опалення','Панорамна тераса','Власна криниця']},
+    ru:{title:'Дом у леса',desc:'Просторный дом для большой семьи. Выход в лес, панорамная терраса и автономное отопление.',features:['Участок 12 соток','Автономное отопление','Панорамная терраса','Собственный колодец']},
+    en:{title:'House by the forest',desc:'Spacious house for a large family. Direct access to the forest, panoramic terrace and independent heating.',features:['1,200 m² plot','Independent heating','Panoramic terrace','Private well']}
+  },
+  6:{
+    uk:{title:'Пентхаус із терасою',desc:'Дворівневий пентхаус із терасою 60 м² та панорамним видом на місто. Індивідуальний дизайн-проєкт і система «розумний будинок».',features:['Тераса 60 м²','Розумний будинок','Вид на місто','2 паркомісця']},
+    ru:{title:'Пентхаус с террасой',desc:'Двухуровневый пентхаус с террасой 60 м² и панорамным видом на город. Индивидуальный дизайн-проект и система «умный дом».',features:['Терраса 60 м²','Умный дом','Вид на город','2 парковочных места']},
+    en:{title:'Penthouse with a terrace',desc:'Two-level penthouse with a 60 m² terrace and panoramic city views. Custom design project and a smart-home system.',features:['60 m² terrace','Smart home','City views','2 parking spaces']}
+  },
+  7:{
+    uk:{title:'Затишна студія в центрі',desc:'Компактна студія в історичному центрі Львова. Ідеально для власного проживання або здавання в оренду.',features:['Центр міста','Меблі включено','Високі стелі','Окупність 9%']},
+    ru:{title:'Уютная студия в центре',desc:'Компактная студия в историческом центре Львова. Идеально для собственного проживания или сдачи в аренду.',features:['Центр города','Мебель включена','Высокие потолки','Окупаемость 9%']},
+    en:{title:'Cozy studio in the centre',desc:'Compact studio in the historic centre of Lviv. Ideal for living in or renting out.',features:['City centre','Furnished','High ceilings','9% payback']}
+  }
+};
+
+const I18N={
+uk:{
+  title:'DOMOVA — Нерухомість України',
+  meta:'DOMOVA — перевірена нерухомість України: квартири, будинки та новобудови в Києві, Одесі, Львові та Харкові.',
+  logo_aria:'DOMOVA — на головну',nav_home:'Головна',nav_offers:'Нерухомість',
+  fav_aria:'Показати обране',fav_title:'Обране',menu:'Меню',lang_aria:'Мова',
+  eyebrow:'Нерухомість України · 2026',
+  h1:'Знайдіть свій <em>ідеальний</em> дім',
+  stat1:'<b>12 400+</b>об’єктів у базі',stat2:'<b>38</b>міст України',stat3:'<b>15 хв</b>середній час відповіді',
+  b1_t:'Перевірені об’єкти',b1_p:'Кожне оголошення проходить ручну модерацію та перевірку документів.',
+  b2_t:'Перегляд за 24 години',b2_p:'Узгодимо зустріч із власником у зручний для вас час — навіть сьогодні.',
+  b3_t:'Без прихованих комісій',b3_p:'Прозорі ціни та супровід юриста на всіх етапах угоди.',
+  reset_filters:'Скинути фільтри',filter:'Фільтр',sort_aria:'Сортування',
+  sort_default:'Спочатку популярні',sort_asc:'Ціна: за зростанням',sort_desc:'Ціна: за спаданням',sort_area:'Площа: більша',
+  title_all:'Нерухомість',sub_all:'Усі об’єкти: квартири, будинки та новобудови',
+  title_favs:'Обране',sub_favs:'Ви зберегли {n} {obj}',sub_favs_empty:'Тут з’являться об’єкти, які вам сподобались',
+  title_results:'Результати пошуку',sub_found:'Знайдено {n} {obj}',
+  obj:['об’єкт','об’єкти','об’єктів'],
+  footer_text:'Допомагаємо знаходити ідеальне житло в Україні з 2019 року. Понад 12 000 угод і тисячі задоволених родин.',
+  footer_label:'Зв’язатися з нами',footer_addr:'Київ, вул. Хрещатик, 22',footer_hours:'Пн–Нд, 9:00–21:00',
+  footer_c:'© 2026 DOMOVA — нерухомість України',footer_r:'Усі права захищені',
+  rooms_short:['{n} кімн.','{n} кімн.','{n} кімн.'],storeys:['{n} поверх','{n} поверхи','{n} поверхів'],m2:'м²',
+  fav_add:'В обране',more:'Докладніше',book:'Перегляд',
+  empty_fav_t:'В обраному поки порожньо',empty_none_t:'Нічого не знайдено',
+  empty_fav_p:'Натискайте на ♥ в картках, щоб зберігати об’єкти.',empty_none_p:'Спробуйте змінити параметри фільтра або розширити діапазон ціни.',
+  show_all:'Показати всі об’єкти',
+  fav_added:'Додано до обраного ♥',fav_removed:'Видалено з обраного',in_fav:'В обраному',to_fav:'В обране',
+  close:'Закрити',spec_rooms:'кімнат',spec_area:'площа',spec_floor:'поверх',spec_type:'тип',
+  book_long:'Записатися на перегляд',form_name:'Ваше ім’я',ph_name:'Іван Іваненко',form_phone:'Телефон',
+  form_date:'Зручна дата',form_comment:'Коментар',ph_comment:'Наприклад: після 18:00',send:'Надіслати заявку',
+  filter_type:'Тип',type_:'Будь-який',filter_city:'Місто',all_cities:'Усі міста',filter_rooms:'Кімнат',any_rooms:'Будь-яка',
+  filter_price:'Ціна, ₴',from:'Від',to:'До',price_from_aria:'Ціна від',price_to_aria:'Ціна до',
+  presets:['до 3 млн','3–6 млн','6–10 млн','від 10 млн'],mln:'{n} млн',
+  reset:'Скинути',nothing:'Нічого не знайдено',show_n:'Показати {n}',no_results:'Немає результатів',
+  fill_err:'Заповніть ім’я та телефон',sent:'Заявку надіслано! Ми зв’яжемося з вами протягом 15 хвилин.',
+  type_apt:'Квартира',type_house:'Будинок',type_new:'Новобудова',
+  tag_hot:'Хіт продажів',tag_excl:'Ексклюзив',tag_new:'Новинка',tag_prem:'Преміум',tag_deal:'Вигідно'
+},
+ru:{
+  title:'DOMOVA — Недвижимость Украины',
+  meta:'DOMOVA — проверенная недвижимость Украины: квартиры, дома и новостройки в Киеве, Одессе, Львове и Харькове.',
+  logo_aria:'DOMOVA — на главную',nav_home:'Главная',nav_offers:'Недвижимость',
+  fav_aria:'Показать избранное',fav_title:'Избранное',menu:'Меню',lang_aria:'Язык',
+  eyebrow:'Недвижимость Украины · 2026',
+  h1:'Найдите свой <em>идеальный</em> дом',
+  stat1:'<b>12 400+</b>объектов в базе',stat2:'<b>38</b>городов Украины',stat3:'<b>15 мин</b>среднее время ответа',
+  b1_t:'Проверенные объекты',b1_p:'Каждое объявление проходит ручную модерацию и проверку документов.',
+  b2_t:'Просмотр за 24 часа',b2_p:'Согласуем встречу с владельцем в удобное для вас время — даже сегодня.',
+  b3_t:'Без скрытых комиссий',b3_p:'Прозрачные цены и сопровождение юриста на всех этапах сделки.',
+  reset_filters:'Сбросить фильтры',filter:'Фильтр',sort_aria:'Сортировка',
+  sort_default:'Сначала популярные',sort_asc:'Цена: по возрастанию',sort_desc:'Цена: по убыванию',sort_area:'Площадь: большая',
+  title_all:'Недвижимость',sub_all:'Все объекты: квартиры, дома и новостройки',
+  title_favs:'Избранное',sub_favs:'Вы сохранили {n} {obj}',sub_favs_empty:'Здесь появятся объекты, которые вам понравились',
+  title_results:'Результаты поиска',sub_found:'Найдено {n} {obj}',
+  obj:['объект','объекта','объектов'],
+  footer_text:'Помогаем находить идеальное жильё в Украине с 2019 года. Более 12 000 сделок и тысячи довольных семей.',
+  footer_label:'Связаться с нами',footer_addr:'Киев, ул. Крещатик, 22',footer_hours:'Пн–Вс, 9:00–21:00',
+  footer_c:'© 2026 DOMOVA — недвижимость Украины',footer_r:'Все права защищены',
+  rooms_short:['{n} комн.','{n} комн.','{n} комн.'],storeys:['{n} этаж','{n} этажа','{n} этажей'],m2:'м²',
+  fav_add:'В избранное',more:'Подробнее',book:'Просмотр',
+  empty_fav_t:'В избранном пока пусто',empty_none_t:'Ничего не найдено',
+  empty_fav_p:'Нажимайте на ♥ в карточках, чтобы сохранять объекты.',empty_none_p:'Попробуйте изменить параметры фильтра или расширить диапазон цены.',
+  show_all:'Показать все объекты',
+  fav_added:'Добавлено в избранное ♥',fav_removed:'Удалено из избранного',in_fav:'В избранном',to_fav:'В избранное',
+  close:'Закрыть',spec_rooms:'комнат',spec_area:'площадь',spec_floor:'этаж',spec_type:'тип',
+  book_long:'Записаться на просмотр',form_name:'Ваше имя',ph_name:'Иван Иванов',form_phone:'Телефон',
+  form_date:'Удобная дата',form_comment:'Комментарий',ph_comment:'Например: после 18:00',send:'Отправить заявку',
+  filter_type:'Тип',type_:'Любой',filter_city:'Город',all_cities:'Все города',filter_rooms:'Комнат',any_rooms:'Любое',
+  filter_price:'Цена, ₴',from:'От',to:'До',price_from_aria:'Цена от',price_to_aria:'Цена до',
+  presets:['до 3 млн','3–6 млн','6–10 млн','от 10 млн'],mln:'{n} млн',
+  reset:'Сбросить',nothing:'Ничего не найдено',show_n:'Показать {n}',no_results:'Нет результатов',
+  fill_err:'Заполните имя и телефон',sent:'Заявка отправлена! Мы свяжемся с вами в течение 15 минут.',
+  type_apt:'Квартира',type_house:'Дом',type_new:'Новостройка',
+  tag_hot:'Хит продаж',tag_excl:'Эксклюзив',tag_new:'Новинка',tag_prem:'Премиум',tag_deal:'Выгодно'
+},
+en:{
+  title:'DOMOVA — Ukrainian Real Estate',
+  meta:'DOMOVA — verified real estate in Ukraine: apartments, houses and new builds in Kyiv, Odesa, Lviv and Kharkiv.',
+  logo_aria:'DOMOVA — back to home',nav_home:'Home',nav_offers:'Properties',
+  fav_aria:'Show favorites',fav_title:'Favorites',menu:'Menu',lang_aria:'Language',
+  eyebrow:'Ukrainian real estate · 2026',
+  h1:'Find your <em>perfect</em> home',
+  stat1:'<b>12,400+</b>properties listed',stat2:'<b>38</b>cities across Ukraine',stat3:'<b>15 min</b>average response time',
+  b1_t:'Verified properties',b1_p:'Every listing goes through manual moderation and document checks.',
+  b2_t:'Viewing within 24 hours',b2_p:'We’ll arrange a meeting with the owner at a time that suits you — even today.',
+  b3_t:'No hidden fees',b3_p:'Transparent pricing and legal support at every stage of the deal.',
+  reset_filters:'Reset filters',filter:'Filter',sort_aria:'Sort',
+  sort_default:'Most popular first',sort_asc:'Price: low to high',sort_desc:'Price: high to low',sort_area:'Area: largest first',
+  title_all:'Properties',sub_all:'All properties: apartments, houses and new builds',
+  title_favs:'Favorites',sub_favs:'You’ve saved {n} {obj}',sub_favs_empty:'Properties you like will appear here',
+  title_results:'Search results',sub_found:'{n} {obj} found',
+  obj:['property','properties'],
+  footer_text:'We’ve been helping people find their ideal home in Ukraine since 2019. Over 12,000 deals and thousands of happy families.',
+  footer_label:'Contact us',footer_addr:'22 Khreshchatyk St, Kyiv',footer_hours:'Mon–Sun, 9:00–21:00',
+  footer_c:'© 2026 DOMOVA — Ukrainian real estate',footer_r:'All rights reserved',
+  rooms_short:['{n} room','{n} rooms'],storeys:['{n} floor','{n} floors'],m2:'m²',
+  fav_add:'Add to favorites',more:'Details',book:'Viewing',
+  empty_fav_t:'No favorites yet',empty_none_t:'Nothing found',
+  empty_fav_p:'Tap ♥ on a card to save a property.',empty_none_p:'Try changing the filters or widening the price range.',
+  show_all:'Show all properties',
+  fav_added:'Added to favorites ♥',fav_removed:'Removed from favorites',in_fav:'Saved',to_fav:'Save',
+  close:'Close',spec_rooms:'rooms',spec_area:'area',spec_floor:'floor',spec_type:'type',
+  book_long:'Book a viewing',form_name:'Your name',ph_name:'John Smith',form_phone:'Phone',
+  form_date:'Preferred date',form_comment:'Comment',ph_comment:'E.g. after 6 PM',send:'Send request',
+  filter_type:'Type',type_:'Any',filter_city:'City',all_cities:'All cities',filter_rooms:'Rooms',any_rooms:'Any',
+  filter_price:'Price, ₴',from:'From',to:'To',price_from_aria:'Price from',price_to_aria:'Price to',
+  presets:['up to ₴3M','₴3–6M','₴6–10M','from ₴10M'],mln:'{n}M',
+  reset:'Reset',nothing:'Nothing found',show_n:'Show {n}',no_results:'No results',
+  fill_err:'Please enter your name and phone',sent:'Request sent! We’ll contact you within 15 minutes.',
+  type_apt:'Apartment',type_house:'House',type_new:'New build',
+  tag_hot:'Bestseller',tag_excl:'Exclusive',tag_new:'New',tag_prem:'Premium',tag_deal:'Great deal'
+}
+};
+const LANGS=['uk','ru','en'];
+const LOCALES={uk:'uk-UA',ru:'ru-RU',en:'en-US'};
+const LANG_KEY='domova_lang_v1';
+let lang='uk';
+try{const s=localStorage.getItem(LANG_KEY);if(LANGS.includes(s))lang=s;}catch(e){}
+
+const t=(k,v)=>{
+  let s=I18N[lang][k];
+  if(s===undefined)s=I18N.uk[k];
+  if(s===undefined)return k;
+  return v?String(s).replace(/\{(\w+)\}/g,(m,x)=>v[x]!==undefined?v[x]:m):s;
+};
+function pluralForm(n,forms){
+  let f;
+  if(forms.length===2)f=n===1?forms[0]:forms[1];
+  else{
+    const m10=n%10,m100=n%100;
+    f=(m10===1&&m100!==11)?forms[0]:(m10>=2&&m10<=4&&(m100<10||m100>=20))?forms[1]:forms[2];
+  }
+  return f.replace('{n}',n);
+}
+const hx=h=>HX[h.id][lang];
+const cityName=k=>CITIES[k][lang];
+const distName=k=>DISTRICTS[k][lang];
+const objWord=n=>pluralForm(n,I18N[lang].obj);
+const roomsShort=n=>pluralForm(n,I18N[lang].rooms_short);
+const floorText=h=>h.storeys?pluralForm(h.storeys,I18N[lang].storeys):h.floor;
+const millions=x=>t('mln',{n:x});
+
+// у <img> подія error не спливає — ловимо у фазі capture одним обробником
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.remove();},true);
+
+const FAV_KEY='domova_favs_v1';
+let favs=new Set();
+try{favs=new Set(JSON.parse(localStorage.getItem(FAV_KEY)||'[]'));}catch(e){}
+
+const EMPTY={type:'',city:'',rooms:'',min:'',max:''};
+const state={filters:{...EMPTY},favOnly:false,sort:'default'};
+let nf=new Intl.NumberFormat(LOCALES[lang]);
+const fmt=n=>nf.format(n)+' ₴';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+
+const header=$('#header');
+const nav=$('#nav');
+const burger=$('#burger');
+const favBtn=$('#favBtn');
+const favCount=$('#favCount');
+const offersEl=$('#offers');
+const offersTitle=$('#offersTitle');
+const offersSub=$('#offersSub');
+const resetBtn=$('#resetBtn');
+const filterBtn=$('#filterBtn');
+const sortSel=$('#sortSel');
+const overlay=$('#overlay');
+const modalBody=$('#modalBody');
+const toastEl=$('#toast');
+const offersSection=$('#offersSection');
+
+const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>10);
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+
+burger.addEventListener('click',()=>{
+  const open=nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded',String(open));
+});
+nav.addEventListener('click',e=>{
+  const a=e.target.closest('a');
+  if(!a)return;
+  nav.classList.remove('open');
+  burger.setAttribute('aria-expanded','false');
+  $$('.nav a').forEach(x=>{
+    const on=x===a;
+    x.classList.toggle('on',on);
+    if(on)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current');
+  });
+});
+
+const cityKeys=[...new Set(HOUSES.map(h=>h.city))];
+const sortedCities=()=>cityKeys.slice().sort((a,b)=>cityName(a).localeCompare(cityName(b),lang));
+const filtersOn=()=>Object.values(state.filters).some(Boolean);
+const hasFilters=()=>filtersOn()||state.favOnly;
+
+const matches=(h,f)=>
+  (!f.type||h.type===f.type)&&(!f.city||h.city===f.city)&&
+  (!f.rooms||(f.rooms==='4'?h.rooms>=4:h.rooms===+f.rooms))&&
+  (f.min===''||h.price>=+f.min)&&(f.max===''||h.price<=+f.max);
+const SORTS={'price-asc':(a,b)=>a.price-b.price,'price-desc':(a,b)=>b.price-a.price,'area-desc':(a,b)=>b.area-a.area};
+const getFiltered=()=>{
+  const list=HOUSES.filter(h=>matches(h,state.filters)&&(!state.favOnly||favs.has(h.id)));
+  return SORTS[state.sort]?list.sort(SORTS[state.sort]):list;
+};
+
+function cardHTML(h,i){
+  const on=favs.has(h.id);
+  return `
+  <article class="card" data-id="${h.id}" tabindex="0">
+    <div class="ph"><img src="${h.img}" alt="${esc(hx(h).title)}" loading="lazy" decoding="async"></div>
+    <div class="body">
+      <div class="meta">
+        <span>${esc(t('type_'+h.type))}</span>
+        ${h.tag?`<span class="mtag ${h.tagType}">${esc(t('tag_'+h.tag))}</span>`:''}
+        <button class="fav ${on?'on':''}" data-fav="${h.id}" aria-label="${esc(t('fav_add'))}" aria-pressed="${on}">
+          <svg width="17" height="17" aria-hidden="true"><use href="#i-heart"/></svg>
+        </button>
+      </div>
+      <div class="price">${fmt(h.price)}</div>
+      <h3>${esc(hx(h).title)}</h3>
+      <div class="loc">${esc(cityName(h.city))}, ${esc(distName(h.district))}</div>
+      <dl class="specs">
+        <div><dt>${t('spec_rooms')}</dt><dd>${h.rooms}</dd></div>
+        <div><dt>${t('spec_area')}</dt><dd>${h.area} ${t('m2')}</dd></div>
+        <div><dt>${t('spec_floor')}</dt><dd>${esc(floorText(h))}</dd></div>
+      </dl>
+      <div class="card-actions">
+        <button class="btn" data-more="${h.id}" type="button">${t('more')}</button>
+        <button class="btn fill" data-book="${h.id}" type="button">${t('book')}</button>
+      </div>
+    </div>
+  </article>`;
+}
+
+const emptyHTML=()=>`
+  <div class="empty">
+    <div class="empty-ico">🔍</div>
+    <h3>${state.favOnly?t('empty_fav_t'):t('empty_none_t')}</h3>
+    <p>${state.favOnly?t('empty_fav_p'):t('empty_none_p')}</p>
+    <button class="btn fill" data-reset type="button">${state.favOnly?t('show_all'):t('reset_filters')}</button>
+  </div>`;
+
+function render(){
+  const list=getFiltered();
+  offersEl.innerHTML=list.length?list.map(cardHTML).join(''):emptyHTML();
+  if(state.favOnly){
+    offersTitle.textContent=t('title_favs');
+    offersSub.textContent=list.length?t('sub_favs',{n:list.length,obj:objWord(list.length)}):t('sub_favs_empty');
+  }else if(hasFilters()){
+    offersTitle.textContent=t('title_results');
+    offersSub.textContent=t('sub_found',{n:list.length,obj:objWord(list.length)});
+  }else{
+    offersTitle.textContent=t('title_all');
+    offersSub.textContent=t('sub_all');
+  }
+  resetBtn.hidden=!hasFilters();
+  updateFavCount();
+  filterBtn.classList.toggle('active-filter',filtersOn());
+}
+
+function persistFavs(){try{localStorage.setItem(FAV_KEY,JSON.stringify([...favs]));}catch(e){}}
+function updateFavCount(){
+  favCount.textContent=favs.size;
+  favCount.classList.toggle('show',favs.size>0);
+}
+function toggleFav(id){
+  id=Number(id);
+  if(favs.has(id))favs.delete(id);else favs.add(id);
+  persistFavs();
+  const on=favs.has(id);
+  $$(`[data-fav="${id}"]`).forEach(el=>{
+    el.classList.toggle('on',on);
+    el.setAttribute('aria-pressed',String(on));
+    if(el.hasAttribute('data-label'))el.textContent=on?t('in_fav'):t('to_fav');
+  });
+  updateFavCount();
+  if(state.favOnly)render();
+  toast(on?t('fav_added'):t('fav_removed'));
+}
+
+favBtn.addEventListener('click',()=>{
+  state.favOnly=!state.favOnly;
+  favBtn.classList.toggle('active',state.favOnly);
+  render();
+  offersSection.scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+let lastFocus=null;
+function openModal(html){
+  lastFocus=document.activeElement;
+  modalBody.innerHTML=html;
+  overlay.classList.add('open');
+  document.body.style.overflow='hidden';
+  const x=overlay.querySelector('.modal-x');
+  if(x)x.focus();
+}
+function closeModal(){
+  overlay.classList.remove('open');
+  document.body.style.overflow='';
+  modalBody.innerHTML='';
+  if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
+
+function openDetails(id){
+  const h=HOUSES.find(x=>x.id===Number(id));
+  if(!h)return;
+  const on=favs.has(h.id);
+  openModal(`
+    <div class="modal-head">
+      <img src="${h.img}" alt="${esc(hx(h).title)}">
+      <button class="modal-x" data-close aria-label="${esc(t('close'))}">×</button>
+      ${h.tag?`<span class="tag ${h.tagType}" style="top:14px;left:14px">${esc(t('tag_'+h.tag))}</span>`:''}
+    </div>
+    <div class="modal-body">
+      <div class="modal-top">
+        <div>
+          <h2>${esc(hx(h).title)}</h2>
+          <p class="modal-loc">${esc(cityName(h.city))}, ${esc(distName(h.district))} · ${esc(t('type_'+h.type))}</p>
+        </div>
+        <div class="modal-price">${fmt(h.price)}</div>
+      </div>
+      <div class="specs-big">
+        <div><b>${h.rooms}</b><span>${t('spec_rooms')}</span></div>
+        <div><b>${h.area} ${t('m2')}</b><span>${t('spec_area')}</span></div>
+        <div><b>${esc(floorText(h))}</b><span>${t('spec_floor')}</span></div>
+        <div><b>${esc(t('type_'+h.type))}</b><span>${t('spec_type')}</span></div>
+      </div>
+      <p class="modal-desc">${esc(hx(h).desc)}</p>
+      <ul class="features">${hx(h).features.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>
+      <div class="modal-actions">
+        <button class="btn fill" data-book="${h.id}" type="button">${t('book_long')}</button>
+        <button class="btn ${on?'on':''}" data-fav="${h.id}" data-label="1" type="button">${on?t('in_fav'):t('to_fav')}</button>
+      </div>
+    </div>
+  `);
+}
+
+function openBooking(id){
+  const h=HOUSES.find(x=>x.id===Number(id));
+  if(!h)return;
+  openModal(`
+    <div class="modal-body">
+      <button class="modal-x" data-close aria-label="${esc(t('close'))}">×</button>
+      <h2>${t('book_long')}</h2>
+      <p class="modal-loc">${esc(hx(h).title)} — ${esc(cityName(h.city))}, ${esc(distName(h.district))} · ${fmt(h.price)}</p>
+      <form class="form" id="bookForm" novalidate>
+        <label class="fld"><span>${t('form_name')}</span><input name="name" required placeholder="${esc(t('ph_name'))}" autocomplete="name"></label>
+        <label class="fld"><span>${t('form_phone')}</span><input name="phone" type="tel" required placeholder="+380 __ ___ __ __" autocomplete="tel"></label>
+        <label class="fld"><span>${t('form_date')}</span><input name="date" type="date"></label>
+        <label class="fld"><span>${t('form_comment')}</span><input name="comment" placeholder="${esc(t('ph_comment'))}"></label>
+        <button class="btn fill" type="submit">${t('send')}</button>
+      </form>
+    </div>
+  `);
+}
+
+const MAX_PRICE=Math.ceil(Math.max(...HOUSES.map(h=>h.price))/5e5)*5e5;
+const PRESET_RANGES=[[0,3e6],[3e6,6e6],[6e6,1e7],[1e7,0]];
+const ICONS={
+  '':'<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>',
+  'apt':'<path d="M5 21V4h10v17M15 9h4v12M3 21h18M9 8h2M9 12h2M9 16h2"/>',
+  'house':'<path d="M3 11l9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/>',
+  'new':'<path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>'
+};
+const opt=(name,val,cur,inner)=>`<label class="opt"><input type="radio" name="${name}" value="${esc(val)}"${val===cur?' checked':''}><span>${inner}</span></label>`;
+const readFilters=form=>{
+  const v={...EMPTY,...Object.fromEntries(new FormData(form))};
+  v.min=+v.min>0?String(+v.min):'';
+  v.max=+v.max>0?String(+v.max):'';
+  return v;
+};
+
+function openFilter(){
+  const f=state.filters;
+  openModal(`
+    <div class="fl-head">
+      <button class="modal-x" data-close aria-label="${esc(t('close'))}">×</button>
+      <div class="fl-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16M7 12h10M10 19h4"/></svg></div>
+      <div><h2>${t('filter')}</h2><p id="flCount"></p></div>
+    </div>
+    <form class="fl-body" id="filterForm">
+      <fieldset class="grp"><legend>${t('filter_type')}</legend><div class="opts opts-type">
+        ${Object.entries(ICONS).map(([v,d])=>opt('type',v,f.type,`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>${t('type_'+v)}`)).join('')}
+      </div></fieldset>
+      <fieldset class="grp"><legend>${t('filter_city')}</legend><div class="opts">
+        ${['',...sortedCities()].map(c=>opt('city',c,f.city,c?cityName(c):t('all_cities'))).join('')}
+      </div></fieldset>
+      <fieldset class="grp"><legend>${t('filter_rooms')}</legend><div class="opts opts-rooms">
+        ${[['',t('any_rooms')],['1','1'],['2','2'],['3','3'],['4','4+']].map(([v,l])=>opt('rooms',v,f.rooms,l)).join('')}
+      </div></fieldset>
+      <fieldset class="grp"><legend>${t('filter_price')}</legend>
+        <div class="price-in">
+          <label class="fld"><span>${t('from')}</span><input type="number" name="min" min="0" step="100000" placeholder="0" inputmode="numeric" value="${esc(f.min)}"></label><i></i>
+          <label class="fld"><span>${t('to')}</span><input type="number" name="max" min="0" step="100000" placeholder="∞" inputmode="numeric" value="${esc(f.max)}"></label>
+        </div>
+      </fieldset>
+      <div class="filter-actions">
+        <button class="btn" type="button" data-filter-reset>${t('reset')}</button>
+        <button class="btn fill" type="submit" id="flGo"></button>
+      </div>
+    </form>`);
+  initFilter();
+}
+
+function initFilter(){
+  const form=$('#filterForm'),inMin=form.elements.min,inMax=form.elements.max;
+  const go=$('#flGo');
+  const sync=()=>{
+    const f=readFilters(form),n=HOUSES.filter(h=>matches(h,f)).length;
+    $('#flCount').textContent=n?t('sub_found',{n,obj:objWord(n)}):t('nothing');
+    go.disabled=!n;
+    go.textContent=n?t('show_n',{n}):t('no_results');
+  };
+  form.addEventListener('input',sync);
+  sync();
+}
+filterBtn.addEventListener('click',openFilter);
+
+document.addEventListener('click',e=>{
+  const t=e.target;
+  const langEl=t.closest('[data-lang]');
+  if(langEl){setLang(langEl.dataset.lang);return;}
+  const favEl=t.closest('[data-fav]');
+  const bookEl=t.closest('[data-book]');
+  const moreEl=t.closest('[data-more]');
+  const resetEl=t.closest('[data-reset]');
+  if(favEl){toggleFav(favEl.dataset.fav);return;}
+  if(bookEl){openBooking(bookEl.dataset.book);return;}
+  if(moreEl){openDetails(moreEl.dataset.more);return;}
+  if(resetEl){resetFilters();return;}
+  if(t.closest('[data-filter-reset]')){
+    state.filters={...EMPTY};
+    closeModal();
+    render();
+    return;
+  }
+  if(t.closest('[data-close]')||t===overlay){closeModal();return;}
+  const card=t.closest('.card[data-id]');
+  if(card&&!t.closest('button'))openDetails(card.dataset.id);
+});
+
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&overlay.classList.contains('open'))closeModal();
+  if(e.key==='Enter'){
+    const card=document.activeElement&&document.activeElement.classList.contains('card')?document.activeElement:null;
+    if(card)openDetails(card.dataset.id);
+  }
+});
+
+sortSel.addEventListener('change',()=>{
+  state.sort=sortSel.value;
+  render();
+});
+
+function resetFilters(){
+  state.filters={...EMPTY};
+  state.favOnly=false;
+  favBtn.classList.remove('active');
+  sortSel.value='default';
+  state.sort='default';
+  render();
+}
+resetBtn.addEventListener('click',resetFilters);
+
+document.addEventListener('submit',e=>{
+  if(e.target.id==='bookForm'){
+    e.preventDefault();
+    const f=e.target;
+    if(!f.name.value.trim()||!f.phone.value.trim()){
+      toast(t('fill_err'));
+      return;
+    }
+    closeModal();
+    toast(t('sent'));
+    return;
+  }
+  if(e.target.id==='filterForm'){
+    e.preventDefault();
+    state.filters=readFilters(e.target);
+    state.favOnly=false;
+    favBtn.classList.remove('active');
+    closeModal();
+    render();
+    offersSection.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+});
+
+let toastTimer;
+function toast(msg){
+  toastEl.textContent=msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>toastEl.classList.remove('show'),2600);
+}
+
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+    });
+  },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  $$('.reveal').forEach(el=>io.observe(el));
+}else{
+  $$('.reveal').forEach(el=>el.classList.add('in'));
+}
+
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.title=t('title');
+  const md=$('meta[name="description"]');if(md)md.setAttribute('content',t('meta'));
+  nf=new Intl.NumberFormat(LOCALES[lang]);
+  $$('[data-i18n]').forEach(el=>{el.textContent=t(el.dataset.i18n);});
+  $$('[data-i18n-html]').forEach(el=>{el.innerHTML=t(el.dataset.i18nHtml);});
+  $$('[data-i18n-attr]').forEach(el=>{
+    el.dataset.i18nAttr.split(';').forEach(pair=>{
+      const [a,k]=pair.split(':');
+      if(a&&k)el.setAttribute(a,t(k));
+    });
+  });
+  $$('[data-lang]').forEach(b=>{
+    const on=b.dataset.lang===lang;
+    b.classList.toggle('on',on);
+    b.setAttribute('aria-pressed',String(on));
+  });
+  if(overlay.classList.contains('open'))closeModal();
+  render();
+}
+function setLang(l){
+  if(!LANGS.includes(l)||l===lang)return;
+  lang=l;
+  try{localStorage.setItem(LANG_KEY,lang);}catch(e){}
+  applyLang();
+}
+
+const langBox=$('#lang'),langBtn=$('#langBtn');
+const setMenu=o=>{langBox.classList.toggle('open',o);langBtn.setAttribute('aria-expanded',String(o));};
+langBtn.addEventListener('click',()=>setMenu(!langBox.classList.contains('open')));
+document.addEventListener('click',e=>{if(!e.target.closest('#lang')||e.target.closest('#langMenu [data-lang]'))setMenu(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
+
+applyLang();
+</script>
+</body>
+</html>
